@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2 class="form-tittle">Log in with</h2>
+        <div class="social-login">
+            <button class="social-button">
+                <img src="google-logo.png" alt="Google" class="social-icon">
+                Google
+            </button>
+            <button class="social-button">
+                <img src="apple.svg" alt="Apple" class="social-icon">
+                Apple
+            </button>
+        </div>
+
+        <p class="separator"><span>or</span></p>
+
+        <form action="#" class="login-form">
+            <div class="input-wrapper">
+                <input type="email" placeholder="Email address" class="input-field" required />
+                <i class="fa-solid fa-envelope" class="material-symbol-rounded"></i>
+            </div>
+
+             <div class="input-wrapper">
+                <input type="password" placeholder="Password" class="input-field" required />
+                <i class="fa-solid fa-lock" class="material-symbol-rounded"></i>
+            </div>
+            <a href="#" class="forgot-pass">Forgot Password?</a>
+
+            <button class="login-button">Log In</button>
+        </form>
+
+        <p class="signup">Don't have an account? <a href="#">Signup now</a></p>
+    </div>
+</body>
+</html>
